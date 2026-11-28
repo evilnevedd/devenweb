@@ -1,13 +1,726 @@
+<!doctype html>
+<html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <!-- Website Title -->
-  <title>DevenWebsite</title>
-  <!-- Favicon Link -->
-  <link rel="icon" type="image/jpeg" href="Logo.jpg">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DevenWebsite</title>
+<link rel="icon" type="image/jpeg" href="Logo.jpg">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Playfair+Display:wght@400;700&family=JetBrains+Mono:wght@400;700&display=swap">
+<style>
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: linear-gradient(0deg, #d1a3ff, #e2adff, #e8d1ff);
+}
 
-  <link rel="stylesheet" href="style1.css">
+.page {
+  position: relative;
+  width: 100%;
+  height: 1000px;
+  overflow-y: clip;
+}
+
+.page * {
+  box-sizing: border-box;
+}
+
+.page > * {
+  position: absolute;
+  margin: 0;
+}
+
+.card-1 {
+  left: calc(max(0px, 50% - 300px) + 28px);
+  top: 80px;
+  width: 544px;
+  height: 52px;
+  background: #ffffff;
+  color: #1b2230;
+  font-family: 'Inter', sans-serif;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 1.4;
+  text-align: left;
+  border-radius: 12px;
+  border: 2px solid #1b2230;
+  box-shadow: 0 4px 14px rgba(0,0,0,.12);
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  white-space: pre-wrap;
+  overflow-wrap: break-word;
+  overflow: hidden;
+}
+
+.heading-2 {
+  left: calc(max(0px, 50% - 300px) + 36px);
+  top: 80px;
+  width: 264px;
+  height: 56px;
+  color: #1b2230;
+  font-family: 'Playfair Display', sans-serif;
+  font-size: 40px;
+  font-weight: 700;
+  line-height: 1.15;
+  text-align: left;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  white-space: pre-wrap;
+  overflow-wrap: break-word;
+  overflow: hidden;
+}
+
+.heading-2 span {
+  background: linear-gradient(90deg, #1b2230, #842d95);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.html-3 {
+  left: calc(max(0px, 50% - 300px) + 400px);
+  top: 80px;
+  width: 172px;
+  height: 28px;
+  color: #1b2230;
+  font-family: 'Inter', sans-serif;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 1.4;
+  text-align: left;
+}
+
+.html-4 {
+  left: 0;
+  top: 0px;
+  width: 100%;
+  height: 64px;
+  color: #1b2230;
+  font-family: 'Inter', sans-serif;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 1.4;
+  text-align: left;
+}
+
+.image-5 {
+  left: calc(max(0px, 50% - 300px) + 28px);
+  top: 146px;
+  width: 216px;
+  height: 216px;
+  background: #e2e8f0;
+  color: #64748b;
+  font-family: 'Inter', sans-serif;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 1.4;
+  text-align: center;
+  border-radius: 6px;
+  border: 2px solid #1b2230;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  white-space: pre-wrap;
+  overflow-wrap: break-word;
+  overflow: hidden;
+  text-decoration: none;
+}
+
+.rect-6 {
+  left: calc(max(0px, 50% - 300px) + 256px);
+  top: 148px;
+  width: 316px;
+  height: 214px;
+  background: #ffffff;
+  color: #000000;
+  font-family: 'Playfair Display', sans-serif;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 1.4;
+  text-align: center;
+  border-radius: 4px;
+  border: 2px solid #1b2230;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  white-space: pre-wrap;
+  overflow-wrap: break-word;
+  overflow: hidden;
+}
+
+.card-7 {
+  left: calc(max(0px, 50% - 300px) + 40px);
+  top: 371px;
+  width: 520px;
+  height: 56px;
+  background: #ffffff;
+  color: #1b2230;
+  font-family: 'Inter', sans-serif;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 1.4;
+  text-align: left;
+  border-radius: 12px;
+  border: 2px solid #1b2230;
+  box-shadow: 0 4px 14px rgba(0,0,0,.12);
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  white-space: pre-wrap;
+  overflow-wrap: break-word;
+  overflow: hidden;
+}
+
+.button-8 {
+  left: calc(max(0px, 50% - 300px) + 54px);
+  top: 376px;
+  width: 150px;
+  height: 46px;
+  background: linear-gradient(0deg, #c9b9fe, #fafafa);
+  color: #ffffff;
+  font-family: 'Inter', sans-serif;
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 1.4;
+  text-align: center;
+  border-radius: 8px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  white-space: pre-wrap;
+  overflow-wrap: break-word;
+  overflow: hidden;
+  text-decoration: none;
+  border: 0;
+  cursor: pointer;
+  align-items: stretch;
+  transition: background .15s, color .15s;
+}
+
+.button-8:hover {
+  background: #000000;
+}
+
+.button-9 {
+  left: calc(max(0px, 50% - 300px) + 225px);
+  top: 376px;
+  width: 150px;
+  height: 46px;
+  background: linear-gradient(0deg, #a68cfd, #ffffff);
+  color: #ffffff;
+  font-family: 'Inter', sans-serif;
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 1.4;
+  text-align: center;
+  border-radius: 8px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  white-space: pre-wrap;
+  overflow-wrap: break-word;
+  overflow: hidden;
+  text-decoration: none;
+  border: 0;
+  cursor: pointer;
+  align-items: stretch;
+  transition: background .15s, color .15s;
+}
+
+.button-9:hover {
+  background: #000000;
+}
+
+.button-10 {
+  left: calc(max(0px, 50% - 300px) + 396px);
+  top: 376px;
+  width: 150px;
+  height: 46px;
+  background: linear-gradient(0deg, #845ffc, #ffffff);
+  color: #ffffff;
+  font-family: 'Inter', sans-serif;
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 1.4;
+  text-align: center;
+  border-radius: 8px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  white-space: pre-wrap;
+  overflow-wrap: break-word;
+  overflow: hidden;
+  text-decoration: none;
+  border: 0;
+  cursor: pointer;
+  align-items: stretch;
+  transition: background .15s, color .15s;
+}
+
+.button-10:hover {
+  background: #000000;
+}
+
+.line-11 {
+  left: calc(max(0px, 50% - 300px) + 8px);
+  top: 68px;
+  width: 2px;
+  height: 920px;
+  background: #1b2230;
+  color: #1b2230;
+  font-family: 'Inter', sans-serif;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 1.4;
+  text-align: left;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  white-space: pre-wrap;
+  overflow-wrap: break-word;
+  overflow: hidden;
+}
+
+.line-12 {
+  left: calc(max(0px, 50% - 300px) + 592px);
+  top: 68px;
+  width: 2px;
+  height: 920px;
+  background: #1b2230;
+  color: #1b2230;
+  font-family: 'Inter', sans-serif;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 1.4;
+  text-align: left;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  white-space: pre-wrap;
+  overflow-wrap: break-word;
+  overflow: hidden;
+}
+
+.card-13 {
+  left: calc(max(0px, 50% - 300px) + 28px);
+  top: 440px;
+  width: 544px;
+  height: 52px;
+  background: #ffffff;
+  color: #1b2230;
+  font-family: 'Inter', sans-serif;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 1.4;
+  text-align: left;
+  border-radius: 12px;
+  border: 2px solid #1b2230;
+  box-shadow: 0 4px 14px rgba(0,0,0,.12);
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  white-space: pre-wrap;
+  overflow-wrap: break-word;
+  overflow: hidden;
+}
+
+.heading-14 {
+  left: calc(max(0px, 50% - 300px) + 28px);
+  top: 448px;
+  width: 544px;
+  height: 56px;
+  color: #1b2230;
+  font-family: 'Playfair Display', sans-serif;
+  font-size: 31px;
+  font-weight: 700;
+  line-height: 1.15;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  white-space: pre-wrap;
+  overflow-wrap: break-word;
+  overflow: hidden;
+}
+
+.heading-14 span {
+  background: linear-gradient(90deg, #1b2230, #842d95);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.rect-15 {
+  left: calc(max(0px, 50% - 300px) + 28px);
+  top: 504px;
+  width: 316px;
+  height: 118px;
+  background: #ffffff;
+  color: #000000;
+  font-family: 'Playfair Display', sans-serif;
+  font-size: 20px;
+  font-weight: 400;
+  line-height: 1.4;
+  text-align: center;
+  border-radius: 4px;
+  border: 2px solid #1b2230;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  white-space: pre-wrap;
+  overflow-wrap: break-word;
+  overflow: hidden;
+}
+
+.card-16 {
+  left: calc(max(0px, 50% - 300px) + 352px);
+  top: 505px;
+  width: 220px;
+  height: 116px;
+  background: #ffffff;
+  color: #1b2230;
+  font-family: 'Playfair Display', sans-serif;
+  font-size: 52px;
+  font-weight: 400;
+  line-height: 1.4;
+  text-align: center;
+  border-radius: 12px;
+  border: 2px solid #1b2230;
+  box-shadow: 0 4px 14px rgba(0,0,0,.12);
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  white-space: pre-wrap;
+  overflow-wrap: break-word;
+  overflow: hidden;
+}
+
+.button-17 {
+  left: calc(max(0px, 50% - 300px) + 411px);
+  top: 576px;
+  width: 102px;
+  height: 30px;
+  background: #000000;
+  color: #ffffff;
+  font-family: 'Playfair Display', sans-serif;
+  font-size: 13px;
+  font-weight: 600;
+  line-height: 1.4;
+  text-align: center;
+  border-radius: 8px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  white-space: pre-wrap;
+  overflow-wrap: break-word;
+  overflow: hidden;
+  text-decoration: none;
+  border: 0;
+  cursor: pointer;
+  align-items: stretch;
+  transition: background .15s, color .15s;
+}
+
+.button-17:hover {
+  background: #ffffff;
+  color: #000000;
+}
+
+.card-18 {
+  left: calc(max(0px, 50% - 300px) + 144px);
+  top: 640px;
+  width: 312px;
+  height: 52px;
+  background: linear-gradient(135deg, #036846, #89cb20);
+  color: #1b2230;
+  font-family: 'Inter', sans-serif;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 1.4;
+  text-align: left;
+  border-radius: 12px;
+  border: 2px solid #1b2230;
+  box-shadow: 0 4px 14px rgba(0,0,0,.12);
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  white-space: pre-wrap;
+  overflow-wrap: break-word;
+  overflow: hidden;
+}
+
+.heading-19 {
+  left: calc(max(0px, 50% - 300px) + 168px);
+  top: 643px;
+  width: 264px;
+  height: 56px;
+  color: #1b2230;
+  font-family: 'JetBrains Mono', sans-serif;
+  font-size: 40px;
+  font-weight: 700;
+  line-height: 1.15;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  white-space: pre-wrap;
+  overflow-wrap: break-word;
+  overflow: hidden;
+}
+
+.heading-19 span {
+  background: linear-gradient(90deg, #1b2230, #2d955a);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.card-20 {
+  left: calc(max(0px, 50% - 300px) + 144px);
+  top: 699px;
+  width: 312px;
+  height: 288px;
+  background: linear-gradient(135deg, #036846, #89cb20);
+  color: #1b2230;
+  font-family: 'Inter', sans-serif;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 1.4;
+  text-align: left;
+  border-radius: 12px;
+  border: 2px solid #1b2230;
+  box-shadow: 0 4px 14px rgba(0,0,0,.12);
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  white-space: pre-wrap;
+  overflow-wrap: break-word;
+  overflow: hidden;
+}
+
+.text-21 {
+  left: calc(max(0px, 50% - 300px) + 170px);
+  top: 704px;
+  width: 260px;
+  height: 136px;
+  color: #000000;
+  font-family: 'Playfair Display', sans-serif;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 1.4;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  white-space: pre-wrap;
+  overflow-wrap: break-word;
+  overflow: hidden;
+}
+
+.iframe-22 {
+  left: calc(max(0px, 50% - 300px) + 154px);
+  top: 816px;
+  width: 288px;
+  height: 162px;
+  background: #e2e8f0;
+  color: #475569;
+  font-family: 'Inter', sans-serif;
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 1.4;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  white-space: pre-wrap;
+  overflow-wrap: break-word;
+  overflow: hidden;
+  border: 0;
+}
+
+.card-23 {
+  left: calc(max(0px, 50% - 300px) + 28px);
+  top: 640px;
+  width: 108px;
+  height: 348px;
+  background: linear-gradient(135deg, #036846, #89cb20);
+  color: #1b2230;
+  font-family: 'Inter', sans-serif;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 1.4;
+  text-align: left;
+  border-radius: 12px;
+  border: 2px solid #1b2230;
+  box-shadow: 0 4px 14px rgba(0,0,0,.12);
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  white-space: pre-wrap;
+  overflow-wrap: break-word;
+  overflow: hidden;
+}
+
+.card-24 {
+  left: calc(max(0px, 50% - 300px) + 464px);
+  top: 639px;
+  width: 108px;
+  height: 348px;
+  background: linear-gradient(135deg, #036846, #89cb20);
+  color: #1b2230;
+  font-family: 'Inter', sans-serif;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 1.4;
+  text-align: left;
+  border-radius: 12px;
+  border: 2px solid #1b2230;
+  box-shadow: 0 4px 14px rgba(0,0,0,.12);
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  white-space: pre-wrap;
+  overflow-wrap: break-word;
+  overflow: hidden;
+}
+
+.text-25 {
+  left: calc(max(0px, 50% - 300px) + 38px);
+  top: 652px;
+  width: 88px;
+  height: 228px;
+  color: #1b2230;
+  font-family: 'Playfair Display', sans-serif;
+  font-size: 16px;
+  font-weight: 700;
+  line-height: 1.4;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  white-space: pre-wrap;
+  overflow-wrap: break-word;
+  overflow: hidden;
+}
+
+.text-26 {
+  left: calc(max(0px, 50% - 300px) + 36px);
+  top: 880px;
+  width: 88px;
+  height: 80px;
+  color: #1b2230;
+  font-family: 'Playfair Display', sans-serif;
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 1.4;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  white-space: pre-wrap;
+  overflow-wrap: break-word;
+  overflow: hidden;
+}
+
+.text-28 {
+  left: calc(max(0px, 50% - 300px) + 476px);
+  top: 816px;
+  width: 96px;
+  height: 80px;
+  color: #1b2230;
+  font-family: 'Playfair Display', sans-serif;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 1.4;
+  text-align: left;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  white-space: pre-wrap;
+  overflow-wrap: break-word;
+  overflow: hidden;
+}
+
+.link-29 {
+  left: calc(max(0px, 50% - 300px) + 468px);
+  top: 708px;
+  width: 100px;
+  height: 64px;
+  color: #203c27;
+  font-family: 'Inter', sans-serif;
+  font-size: 42px;
+  font-weight: 400;
+  line-height: 1.4;
+  text-align: left;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  white-space: pre-wrap;
+  overflow-wrap: break-word;
+  overflow: hidden;
+  text-decoration: underline;
+}
+
+.image-30 {
+  left: calc(max(0px, 50% - 300px) + 270px);
+  top: 288px;
+  width: 60px;
+  height: 60px;
+  background: #e2e8f0;
+  color: #64748b;
+  font-family: 'Inter', sans-serif;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 1.4;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  white-space: pre-wrap;
+  overflow-wrap: break-word;
+  overflow: hidden;
+  text-decoration: none;
+}
+
+.image-31 {
+  left: calc(max(0px, 50% - 300px) + 500px);
+  top: 288px;
+  width: 60px;
+  height: 60px;
+  background: #e2e8f0;
+  color: #64748b;
+  font-family: 'Inter', sans-serif;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 1.4;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  white-space: pre-wrap;
+  overflow-wrap: break-word;
+  overflow: hidden;
+  text-decoration: none;
+}
+</style>
 </head>
+<body>
+<main class="page">
+  <div class="card-1"></div>
+  <h1 class="heading-2"><span>DevenWebsite</span></h1>
+  <div class="html-3">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display&display=swap">
+<p id="age" style="font-family: 'Playfair Display', serif; color: #000;"></p>
+<script>
+  const start = new Date(2026, 8, 22);
+  const now = new Date();
+  const today = new Date(now.getFullYear(), now.getMonth(), now.getDate());
+  const days = Math.floor((today - start) / (1000 * 60 * 60 * 24));
+  document.getElementById("age").textContent = `${days} days old`;
+</script>
+</div>
+  <div class="html-4">
 <body> 
   <div class="purple-checker-banner"> 
     <div class="banner-content"> 
@@ -85,56 +798,43 @@
     } 
   </style> 
 </body>
+</div>
+  <div class="image-5"><img src="applenew.png" alt="Apple image" style="width:100%;height:100%;object-fit:cover"></div>
+  <div class="rect-6"> 
+Welcome to DevenWebsite! 
+The BEST website you have ever been on.
 
-<h1 style="
-  text-align: center;
-  background: linear-gradient(#C190E8, #9D51DB);
-  color: #ffffff;
-  padding: 20px;
-  border-radius: 12px;
-  width: fit-content;
-  margin: 20px auto;
-">
-  Welcome to Deven Website
-</h1>
-<h5 style="
-  text-align: center;
-  background: linear-gradient(#C190E8, #9D51DB);
-  color: #ffffff;
-  padding: 10px;
-  border-radius: 13px;
-  width: fit-content;
-  margin: 5px auto;
-">
-  DevenWebsite is the Best <a href="scary/spookypage.html">website</a> - Me 2026
-</h5>
-<div>
-<p style="text-align: center;">Why Did the Chicken cross the road?</p>
-<p style="text-align: center;"><img style="display: block; margin-left: auto; margin-right: auto;" src="applenew.png" alt="apple" width="199" height="168" /></p>
-<div style="display:flex;justify-content:center;gap:3px"><h5 onmouseover="this.style.transform='scale(1.04)'; " onmouseout="this.style.transform='scale(1)'; "
- style="background:#C9B9FE;color:#fff;padding:10px;border-radius:13px;margin:5px 0"><a href = "Games.html">Games</h5><h5 onmouseover="this.style.transform='scale(1.04)'; " onmouseout="this.style.transform='scale(1)'; "
- style="background:#A68CFD;color:#fff;padding:10px;border-radius:13px;margin:5px 0"><a href = "Articles.html">Articles</h5><h5 onmouseover="this.style.transform='scale(1.04)'; " onmouseout="this.style.transform='scale(1)'; "
- style="background:#845FFC;color:#fff;padding:10px;border-radius:13px;margin:5px 0"><a href = "music.html">Music</h5></div></div>
-<p style="text-align: center;">&nbsp;<a href="https://github.com/SchoolStuff-png"><img src="github.jpg" alt="" width="50" height="50" /></a>&nbsp;<a href="https://youtube.com/@devenseveneleven"><img src="youtube.jpg" alt="" width="50" height="50" /></a></p>
-<p style="text-align: center;">To get to the other side!</p>
-<p style="text-align: center;">⌄ Scroll down ⌄</p>
-<h1 style="text-align: center;">Daily Dev Updates 11/11/26</h1>
-<h3 style="text-align: center;">The Website is fancy now</h3>
-<p style="text-align: center;"><a href="dduarchive.html">DDU Archive</a></p>
-  <h2 style="
-  text-align: center;
-  background: linear-gradient(#009C1A, #00470C);
-  color: #ffffff;
-  padding: 10px;
-  border-radius: 13px;
-  width: fit-content;
-  margin: 5px auto;
-">
-  T-Evil 0 <br>
-  <span style="font-size: 1.2rem;">Is my newest game, releases soon</span> <br>
+Currently we have 573 visits!
+Though most of those are me,,,, 
 
-<span style="font-size: 1rem;">Made completely in python by me, yes yes, i know im a coding genius</span>
-<br> <br> Watch the Trailer here:
-<br> <iframe width="560" height="315" src="https://www.youtube.com/embed/EGL7LcB7jqw?si=4DzRAE-qoGl2ZZAx" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-</h2>
-<p style="text-align: center; margin: 100px auto;">#evil</p>
+⌄ Scroll down ⌄
+ </div>
+  <div class="card-7"></div>
+  <a class="button-8" href="Games.html">Games</a>
+  <a class="button-9" href="Articles.html">Articles</a>
+  <a class="button-10" href="music.html">Music</a>
+  <div class="line-11"></div>
+  <div class="line-12"></div>
+  <div class="card-13"></div>
+  <h1 class="heading-14"><span>Daily Dev Updates</span></h1>
+  <div class="rect-15">I have made the website look a lot better, i know i just changed how the website looked but this is more organized so its better </div>
+  <div class="card-16">11/27/26</div>
+  <a class="button-17" href="dduarchive.html">DDU Archive</a>
+  <div class="card-18"></div>
+  <h1 class="heading-19"><span>T-Evil 0</span></h1>
+  <div class="card-20"></div>
+  <p class="text-21">Is my newest game, releases soon
+Made completely in python by me, yes yes, i know im a coding genius
+Watch The Trailer:</p>
+  <iframe class="iframe-22" src="https://www.youtube.com/embed/EGL7LcB7jqw" title="I can see you, run and hide" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+  <div class="card-23"></div>
+  <div class="card-24"></div>
+  <p class="text-25">Um T-Evil 0 is like really cool very fun type and like yk like um so nonchalant bro, y&#39;know?</p>
+  <p class="text-26">-My brother</p>
+  <p class="text-28">- My Dog</p>
+  <a class="link-29" href="scary/spookypage.html">Bark</a>
+  <a class="image-30" href="https://github.com/evilnevedd"><img src="github.jpg" alt="Image" style="width:100%;height:100%;object-fit:fill"></a>
+  <a class="image-31" href="https://youtube.com/@devenseveneleven"><img src="youtube.jpg" alt="Image" style="width:100%;height:100%;object-fit:fill"></a>
+</main>
+</body>
+</html>
